@@ -3,19 +3,274 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pulso</title>
-</head>
+<title>Pulso - Tu entrenamiento paso a paso</title>
 
-<body style="background:#121212;color:white;text-align:center;padding-top:100px;font-family:Arial;">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#121212;
+color:white;
+}
+
+header{
+background:linear-gradient(135deg,#700000,#d90429);
+padding:60px 20px;
+text-align:center;
+}
+
+.logo{
+font-size:60px;
+margin-bottom:15px;
+}
+
+h1{
+font-size:60px;
+}
+
+.subtitulo{
+font-size:22px;
+margin-top:10px;
+opacity:.9;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+background:white;
+color:#d90429;
+padding:15px 35px;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+}
+
+.contenedor{
+max-width:1000px;
+margin:auto;
+padding:50px 20px;
+}
+
+.seccion-titulo{
+text-align:center;
+margin-bottom:30px;
+font-size:36px;
+color:#ef233c;
+}
+
+.card{
+background:#1f1f1f;
+border-radius:15px;
+padding:20px;
+margin-bottom:15px;
+}
+
+.accordion{
+background:#1f1f1f;
+color:white;
+cursor:pointer;
+padding:20px;
+width:100%;
+border:none;
+text-align:left;
+outline:none;
+font-size:18px;
+margin-bottom:5px;
+border-radius:10px;
+}
+
+.active,.accordion:hover{
+background:#2b2b2b;
+}
+
+.panel{
+padding:0 20px;
+background:#181818;
+max-height:0;
+overflow:hidden;
+transition:max-height .3s ease;
+border-radius:0 0 10px 10px;
+}
+
+.panel p,
+.panel li{
+padding:8px 0;
+line-height:1.7;
+}
+
+ul{
+padding-left:20px;
+}
+
+footer{
+text-align:center;
+padding:50px 20px;
+}
+
+.footer-btn{
+background:#d90429;
+color:white;
+padding:15px 35px;
+border-radius:30px;
+text-decoration:none;
+display:inline-block;
+margin-top:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+🏋️ 🧴 🧻
+</div>
 
 <h1>PULSO</h1>
 
-<p>Tu entrenamiento paso a paso</p>
+<p class="subtitulo">
+Tu entrenamiento paso a paso
+</p>
 
-<a href="https://irondays.app/"
-style="background:#D90429;color:white;padding:15px 25px;text-decoration:none;border-radius:10px;">
+<a class="btn"
+href="https://irondays.app/"
+target="_blank">
 ABRIR PULSO
 </a>
+
+</header>
+
+<section class="contenedor">
+
+<h2 class="seccion-titulo">
+Funciones principales
+</h2>
+
+<div class="card">📅 Calendario inteligente</div>
+<div class="card">💪 Gestión completa de ejercicios</div>
+<div class="card">📈 Seguimiento del progreso</div>
+<div class="card">👥 Profesionales y clientes</div>
+<div class="card">⏱️ Temporizador integrado</div>
+<div class="card">🌍 Español e inglés</div>
+
+</section>
+
+<section class="contenedor">
+
+<h2 class="seccion-titulo">
+Importante: instrucciones y uso
+</h2>
+
+<button class="accordion">📅 01. Calendario: meses, años y días</button>
+<div class="panel">
+<ul>
+<li>Usa Mes o Año para cambiar de vista.</li>
+<li>Las flechas avanzan o retroceden.</li>
+<li>Hoy vuelve a la fecha actual.</li>
+<li>Pulsa cualquier día para abrirlo.</li>
+</ul>
+</div>
+
+<button class="accordion">💪 02. Configurar un día y sus ejercicios</button>
+<div class="panel">
+<ul>
+<li>Añade grupo muscular.</li>
+<li>Guarda notas del día.</li>
+<li>Crea ejercicios personalizados.</li>
+<li>Edita con el lápiz.</li>
+<li>Elimina con la papelera.</li>
+</ul>
+</div>
+
+<button class="accordion">✅ 03. Marcar las series realizadas</button>
+<div class="panel">
+<p>Marca cada serie cuando la completes y sigue tu progreso.</p>
+</div>
+
+<button class="accordion">🖥️ 04. Ejercicios a pantalla completa</button>
+<div class="panel">
+<p>Visualiza y edita ejercicios en modo pantalla completa.</p>
+</div>
+
+<button class="accordion">🖼️ 05. Añadir imágenes</button>
+<div class="panel">
+<p>Añade imágenes desde móvil, tablet u ordenador.</p>
+</div>
+
+<button class="accordion">📋 06. Copiar y pegar un día</button>
+<div class="panel">
+<p>Duplica entrenamientos completos con un clic.</p>
+</div>
+
+<button class="accordion">📅 07. Crear tablas por intervalos de fechas</button>
+<div class="panel">
+<p>Organiza tus entrenamientos en rangos de fechas.</p>
+</div>
+
+<button class="accordion">📈 08. Progreso y entrenamientos pendientes</button>
+<div class="panel">
+<p>Consulta porcentajes y entrenamientos sin completar.</p>
+</div>
+
+<button class="accordion">⏰ 09. Reloj, descanso y volumen de alarma</button>
+<div class="panel">
+<p>Controla descansos con temporizador integrado.</p>
+</div>
+
+<button class="accordion">👥 10. Cuentas, profesionales y clientes</button>
+<div class="panel">
+<p>Gestiona clientes, solicitudes y cuentas.</p>
+</div>
+
+<button class="accordion">🌍 11. Idioma y guardado</button>
+<div class="panel">
+<p>Disponible en español e inglés con guardado local y en cuenta.</p>
+</div>
+
+</section>
+
+<footer>
+
+<h2>Empieza hoy con Pulso</h2>
+
+<p>Organiza tu entrenamiento de forma profesional.</p>
+
+<a class="footer-btn"
+href="https://irondays.app/"
+target="_blank">
+ABRIR PULSO
+</a>
+
+</footer>
+
+<script>
+
+var acc=document.getElementsByClassName("accordion");
+
+for(let i=0;i<acc.length;i++){
+
+acc[i].addEventListener("click",function(){
+
+this.classList.toggle("active");
+
+var panel=this.nextElementSibling;
+
+if(panel.style.maxHeight){
+panel.style.maxHeight=null;
+}else{
+panel.style.maxHeight=panel.scrollHeight+"px";
+}
+
+});
+
+}
+
+</script>
 
 </body>
 </html>
